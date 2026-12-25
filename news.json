@@ -1,52 +1,62 @@
 [
   {
-    "headline": "Russia & Ukraine temporary vibe check holds, but Putin left it on read.",
-    "summary": "The temporary Christmas ceasefire between Russia and Ukraine is holding, but the Kremlin has refused to extend it.",
+    "headline": "Russia and Ukraine did a truce for Christmas, but Russia said no to keeping it going",
+    "clean_headline": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+    "summary": "Gng they actually paused the fighting for Christmas, but Russia refuses to extend the ceasefire any longer.",
     "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
   },
   {
-    "headline": "Frontline troops locking in for Christmas cus the vibes are mad sus.",
-    "summary": "Ukrainian soldiers remain on high combat alert near the front lines as the holiday ceasefire begins.",
+    "headline": "Ukraine front line troops stayed fully pressed even during the Christmas truce",
+    "clean_headline": "Uneasy Christmas near Ukraine front line as ceasefire begins",
+    "summary": "Bro troops on the front lines were still on high alert the whole time the ceasefire was active.",
     "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
   },
   {
-    "headline": "Christmas Eve weather straight up trolling flights and flooding the US.",
-    "summary": "Severe storms on Christmas Eve caused widespread flight cancellations and flood warnings across the United States.",
+    "headline": "Christmas Eve storms completely ruined flights and dropped massive floods across the US",
+    "clean_headline": "Christmas Eve storms bring flight chaos and flood warnings to US",
+    "summary": "The weather literally cooked holiday travel with insane storms and flood warnings everywhere in the US.",
     "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
   },
   {
-    "headline": "Absolute Ohio tragedy: suicide bombing at Pakistan funeral kills at least 19.",
-    "summary": "At least 19 people were killed in a suicide bombing attack at a funeral in Pakistan.",
+    "headline": "Tragic suicide bombing at a Pakistan funeral left 19 people dead",
+    "clean_headline": "At least 19 people killed in suicide bombing at Pakistan funeral",
+    "summary": "Ts is so sad, a terrible bombing at a funeral in Pakistan took 19 lives.",
     "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
   },
   {
-    "headline": "Canadians panic-buying paper money after a massive cyber-attack warning.",
-    "summary": "Demand for physical cash spiked in Canada following warnings about a potential cyber-attack.",
+    "headline": "People in Canada are panic-withdrawing cash after a massive cyber attack warning",
+    "clean_headline": "Demand for cash jumps in Canada after cyber-attack warning",
+    "summary": "Everyone in Canada lowkey panicked after a cyber warning and started grabbing physical paper money.",
     "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
   },
   {
-    "headline": "Defending OpenAI's communist poet bots dropping unhinged AI bars.",
-    "summary": "An opinion piece argues in defense of OpenAI's AI agents that act like anti-capitalist poets.",
+    "headline": "OpenAI dropped some wild anti-capitalist poet AI agents that are actually talking back",
+    "clean_headline": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "summary": "OpenAI made these AI poets that lowkey hate capitalism and everyone is arguing about it.",
     "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
   },
   {
-    "headline": "New dog collar lets AI gaslight you about your pupper's health.",
-    "summary": "Maven Pet is a new device that tracks a dog's vital signs so owners can analyze them using artificial intelligence.",
+    "headline": "Maven Pet tracks dog health so you can yap about vitals with AI",
+    "clean_headline": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+    "summary": "There is now a dog tracker that lets you use AI to analyze your pup's health stats.",
     "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/"
   },
   {
-    "headline": "Why technology completely fried everyone's brains this year.",
-    "summary": "A retrospective look at how technological advancements and trends made people feel overwhelmed and crazy over the past year.",
+    "headline": "Tech companies really made us feel completely insane this entire year",
+    "clean_headline": "Why tech made us feel insane this year",
+    "summary": "Gng this year of tech updates lowkey broke our brains with how wild everything was.",
     "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
   },
   {
-    "headline": "Roblox getting cooked for $75M in Texas child safety lawsuit.",
-    "summary": "Roblox agreed to pay $75 million to settle a lawsuit in Texas regarding child safety concerns on the platform.",
+    "headline": "Roblox has to pay $75M to settle a Texas child safety lawsuit",
+    "clean_headline": "Roblox to pay $75M to settle Texas child safety lawsuit",
+    "summary": "Roblox took a massive L and has to pay $75 million for a Texas child safety lawsuit.",
     "link": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/"
   },
   {
-    "headline": "Task app Things gets possessed by ChatGPT and Claude.",
-    "summary": "The popular task-management app 'Things' has added integrations with AI assistants ChatGPT and Claude.",
+    "headline": "The Things to-do app finally linked up with ChatGPT and Claude",
+    "clean_headline": "Popular to-do app Things now works with ChatGPT and Claude",
+    "summary": "That popular to-do app Things can now talk directly to ChatGPT and Claude.",
     "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
   }
 ]
