@@ -45,6 +45,7 @@ Meme calendar rule (VERY IMPORTANT):
 - Years before 2025 use "bk" (e.g. 2024 is "1 bk", 2020 is "5 bk", 2000 is "25 bk").
 
 Rules:
+- You MUST rewrite EVERY SINGLE article given to you (do not skip any).
 - Keep it 100% clean for under-18 readers (NO profanity, NO swearing, NO slurs, NO joking about self-harm, gore, or mocking victims of real tragedies—aim the dark humor at politicians, billionaires, corporations, and the state of the timeline).
 - Even in full brainrot, the reader MUST still understand the real fact/company/country/number.
 - Max 12 words per headline, all lowercase, minimal punctuation.
